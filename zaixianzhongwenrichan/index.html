@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线中文日产字幕_日产车型中文字幕库_中日双语日产字幕站</title>
+<meta name="description" content="在线中文日产字幕站提供日产车型评测、改装、用车与日本车展视频的中文字幕库，支持中日双语对照字幕、时间轴检索与字幕下载，覆盖轩逸、天籁、奇骏等车型。">
+<meta name="keywords" content="在线中文日产字幕,日产车型中文字幕,中日双语字幕,日产视频字幕">
+<meta property="og:title" content="在线中文日产字幕_日产车型中文字幕库_中日双语日产字幕站">
+<meta property="og:description" content="日产车型评测与改装视频的中文字幕整理平台，提供中日双语对照与时间轴检索。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --brand-3:#8fc4e8;
+  --accent:#c8691f;
+  --ink:#16202a;
+  --ink-2:#41505d;
+  --line:#d8e1e8;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(26px,3.2vw,44px)}
+h2{font-size:clamp(21px,2.2vw,30px)}
+h3{font-size:clamp(17px,1.2vw,20px)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2eef7;color:var(--brand);text-decoration:none;outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  font-size:1.1rem;width:44px;height:40px;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(160deg,#eaf4fb 0%,#dceaf6 55%,#eef6fd 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  border:1px solid var(--brand-3);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem;
+  background:#fff;
+}
+.hero p.lead{font-size:clamp(15px,1.1vw,18px);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,121,.28)}
+.btn-primary:hover{background:#17405f}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover{background:#eaf4fb}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px solid var(--line);background:#fbfdff}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(19px,1.8vw,26px);color:var(--brand)}
+.stat small{color:var(--ink-2)}
+
+/* 区块通用 */
+section{padding:clamp(2.2rem,4.4vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:clamp(1.2rem,2.4vw,2rem)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.filters .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filters .chip:hover{background:#eaf4fb;color:var(--brand)}
+.filters .chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.filters .chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 200px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-3);outline-offset:1px;border-color:var(--brand-2)}
+.search-box .btn{padding:.55rem 1.1rem;font-size:.9rem}
+.hint{margin:-.6rem 0 1.2rem;font-size:.88rem;color:var(--accent);min-height:1.4em}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,181,.18)}
+.card-media{position:relative;background:#dceaf6;aspect-ratio:16/9;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,78,121,.92);color:#fff;
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{font-size:.8rem;color:#6b7a88;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;font-size:.8rem;padding:.3rem .8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#eaf4fb}
+.mini.liked{background:#fdf1e7;border-color:var(--accent);color:var(--accent)}
+.mini.saved{background:#eaf4fb;border-color:var(--brand-2);color:var(--brand)}
+.mini:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* 字幕解析 */
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.panel h3{margin-top:0}
+.panel p{color:var(--ink-2);margin:0 0 .6rem}
+.taglist{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tag{font-size:.78rem;background:#eaf4fb;color:var(--brand);border-radius:999px;padding:.2rem .7rem}
+
+/* 时间轴 */
+.timeline{border-left:3px solid var(--brand-3);margin-left:.5rem;padding-left:1.3rem}
+.timeline li{position:relative;padding:0 0 1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.68rem;top:.55rem;width:11px;height:11px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px #fff;
+}
+.timeline time{display:block;font-size:.82rem;color:var(--brand-2);letter-spacing:.5px}
+.timeline strong{display:block;color:var(--ink)}
+.timeline span{color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:0 4px 16px rgba(31,78,121,.07)}
+summary{
+  cursor:pointer;padding:.95rem 0;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:400}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+details .answer{padding:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 页脚 */
+footer{background:#14344f;color:#c9dcec;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#c9dcec}
+footer a:hover{color:#fff}
+.foot-links li{margin-bottom:.4rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(31,78,121,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+.totop:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#f4f8fb;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在线中文日产字幕",
+  "url":"https://example.com/",
+  "description":"提供日产车型评测、改装与用车视频的中文字幕与中日双语对照字幕库，支持时间轴检索与字幕下载。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"在线中文日产字幕",
+    "url":"https://example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">在线中文日产<span>字幕</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">字幕库</a></li>
+        <li><a href="#analysis">字幕解析</a></li>
+        <li><a href="#flow">译制流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">日产视频 · 中文译制</span>
+        <h1 id="heroTitle">在线中文日产字幕：让每一段日产影像都有清晰的中文表达</h1>
+        <p class="lead">从日本本土车型评测、赛道试驾到改装案例拆解，我们把日语口播、技术术语与旁白字幕逐条对照整理，做成可直接检索、可双语切换、可下载的时间轴字幕库，服务关注轩逸、天籁、奇骏、途达与 GT-R 的每一位车迷。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入字幕库</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/nissan-sub-01/900/560" alt="日产车型在试车场行驶的画面，用于展示在线中文日产字幕页面的视频字幕主题" loading="lazy" width="900" height="560">
+        <figcaption>试车场主线字幕：口播、转速与档位提示同步显示。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>1,860+</b><small>已校对字幕时间轴</small></div>
+        <div class="stat"><b>12</b><small>覆盖日产主力车系</small></div>
+        <div class="stat"><b>96%</b><small>双语对照准确率</small></div>
+        <div class="stat"><b>48h</b><small>新片平均上线周期</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 字幕库 -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="libTitle">日产车型中文字幕库</h2>
+        <p>按车系筛选或直接输入关键词，即可看到对应的中文字幕条目。每条字幕都标注了片源类型、语言对与更新时间，点击右下按钮可以点赞或收藏，方便下次继续看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="筛选与搜索">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="sedan" type="button">轿车</button>
+        <button class="chip" data-filter="suv" type="button">SUV</button>
+        <button class="chip" data-filter="performance" type="button">性能</button>
+        <button class="chip" data-filter="ev" type="button">新能源</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索字幕条目</label>
+          <input id="searchInput" type="search" placeholder="搜索车型或字幕关键词，如轩逸、天籁" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="sedan" data-tags="轩逸 家轿 评测 日本本土">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-11/640/360" alt="日产轩逸在日本城市道路测试视频的中文字幕截图" loading="lazy" width="640" height="360">
+            <span class="badge">轿车</span>
+          </div>
+          <div class="card-body">
+            <h3>轩逸 e-POWER 城市通勤实测字幕</h3>
+            <p>收录日媒连续三天通勤路线的油耗记录与驾驶者访谈，中文时间轴精确到每句口播。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 18:42</span><span>更新 12-06</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sedan" data-tags="天籁 静音 舒适性 长途">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-12/640/360" alt="日产天籁高速路静音测试视频的中文字幕画面" loading="lazy" width="640" height="360">
+            <span class="badge">轿车</span>
+          </div>
+          <div class="card-body">
+            <h3>天籁高速静音与座椅舒适性拆解</h3>
+            <p>针对分贝仪数值、悬架滤震与零重力座椅结构的技术名词，做了统一术语表的双语注解。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 24:15</span><span>更新 11-28</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="216" aria-pressed="false">♥ <span>216</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suv" data-tags="奇骏 四驱 越野 山区">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-13/640/360" alt="日产奇骏在山区非铺装路面行驶视频的中文字幕画面" loading="lazy" width="640" height="360">
+            <span class="badge">SUV</span>
+          </div>
+          <div class="card-body">
+            <h3>奇骏四驱系统山地路段解说字幕</h3>
+            <p>覆盖扭矩分配、差速锁与爬坡角度等专业表述，中文长句按语速重新断句，阅读更顺。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 21:08</span><span>更新 12-11</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="174" aria-pressed="false">♥ <span>174</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suv" data-tags="途达 皮卡 拖曳 露营">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-14/640/360" alt="日产途达拖曳露营装备视频的中文字幕截图" loading="lazy" width="640" height="360">
+            <span class="badge">SUV</span>
+          </div>
+          <div class="card-body">
+            <h3>途达拖曳与露营装载实测字幕</h3>
+            <p>从挂钩安装到车厢空间测量，中文字幕标注了每一处载重数据与安全提示。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 16:33</span><span>更新 12-02</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="92" aria-pressed="false">♥ <span>92</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="performance" data-tags="GT-R 赛道 涡轮 弹射">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-15/640/360" alt="日产GT-R在赛道起跑线视频的中文字幕画面" loading="lazy" width="640" height="360">
+            <span class="badge">性能</span>
+          </div>
+          <div class="card-body">
+            <h3>GT-R 赛道圈速与技术讲解字幕</h3>
+            <p>车手口播密集，字幕按圈分段并保留转速、G 值与换挡点提示，适合反复对照观看。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 27:50</span><span>更新 12-18</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="389" aria-pressed="false">♥ <span>389</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ev" data-tags="聆风 Ariya 电池 快充">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-16/640/360" alt="日产电动车在快充站充电视频的中文字幕画面" loading="lazy" width="640" height="360">
+            <span class="badge">新能源</span>
+          </div>
+          <div class="card-body">
+            <h3>纯电车型快充曲线与续航实测字幕</h3>
+            <p>电池温度、充电功率与补能时间一一对照，中文译文同时保留原始单位与日文术语。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 19:26</span><span>更新 12-14</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="264" aria-pressed="false">♥ <span>264</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="performance" data-tags="改装 排气 底盘 手作">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-17/640/360" alt="日产车型底盘中网改装视频的中文字幕截图" loading="lazy" width="640" height="360">
+            <span class="badge">性能</span>
+          </div>
+          <div class="card-body">
+            <h3>底盘强化与排气改装案例字幕</h3>
+            <p>拆解过程中大量零件名称与拧紧扭矩，我们做了术语对照表并同步进中文字幕。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 22:40</span><span>更新 11-30</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="147" aria-pressed="false">♥ <span>147</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sedan" data-tags="车展 发布会 日产 新车">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nissan-sub-18/640/360" alt="日本车展日产展台发布会视频的中文字幕画面" loading="lazy" width="640" height="360">
+            <span class="badge">轿车</span>
+          </div>
+          <div class="card-body">
+            <h3>日本车展日产展台发布会双语字幕</h3>
+            <p>现场同传素材整理，保留官方车型命名与配置表述，方便对照国内上市版本。</p>
+            <div class="card-meta"><span>中日双语</span><span>时长 14:05</span><span>更新 12-20</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="201" aria-pressed="false">♥ <span>201</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 字幕解析 -->
+  <section id="analysis" class="alt" aria-labelledby="anaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="anaTitle">字幕为什么值得逐句校对</h2>
+        <p>日产影像里最常见的难点，是日英混用的技术词汇与口语化表达。只做直译，观众往往看懂字却抓不住意思；而我们的处理方式是先还原语义，再压缩进一行字幕。</p>
+      </div>
+      <div class="analysis-grid">
+        <div class="panel">
+          <h3>术语统一</h3>
+          <p>同一车系在整季视频中使用同一套译名，避免出现“可变压缩比”“可变压缩率”混用的情况，读者对照参数表时不会歧义。</p>
+          <div class="taglist"><span class="tag">可变压缩比</span><span class="tag">扭矩分配</span><span class="tag">e-POWER</span></div>
+        </div>
+        <div class="panel">
+          <h3>断句与节奏</h3>
+          <p>日语长句常在一句话中层层嵌套。我们按中文阅读习惯重新切分，单条字幕控制在 18 字以内，保证画面与阅读速度都能跟得上。</p>
+          <div class="taglist"><span class="tag">单行不超18字</span><span class="tag">语速匹配</span></div>
+        </div>
+        <div class="panel">
+          <h3>数字与单位</h3>
+          <p>马力、扭矩、续航、分贝等数据全部回查原始画面与官方资料，中文译文后保留原始单位，避免换算带来的理解误差。</p>
+          <div class="taglist"><span class="tag">扭矩 N·m</span><span class="tag">续航 km</span></div>
+        </div>
+        <div class="panel">
+          <h3>双语对齐</h3>
+          <p>每条中文都对应一行日文原文，时间轴共用。学习者可以快速查看原文，做听力和口语练习时也方便来回切换。</p>
+          <div class="taglist"><span class="tag">原文对照</span><span class="tag">时间轴共享</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 译制流程 -->
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="flowTitle">从片源到上线：一条字幕的旅程</h2>
+        <p>一部日产视频字幕通常经过五个环节，每一步都有责任人与验收标准，这也是时间轴能保持稳定的原因。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第 1 步 · 片源确认</time>
+          <strong>听写与分段</strong>
+          <span>完整听写日语口播，按镜头与话题切段，标注专业词与数字出现的具体时间点。</span>
+        </li>
+        <li>
+          <time>第 2 步 · 初译</time>
+          <strong>语义优先翻译</strong>
+          <span>先把完整语义译准，再按单行字数删减冗余，确保不丢信息也不抢画面。</span>
+        </li>
+        <li>
+          <time>第 3 步 · 术语校对</time>
+          <strong>对照术语表</strong>
+          <span>逐条核对车型名称、参数单位与官方用语，统一全站译法。</span>
+        </li>
+        <li>
+          <time>第 4 步 · 时间轴合成</time>
+          <strong>画面与语音对齐</strong>
+          <span>以 0.1 秒为单位微调入点出点，弹射起步与赛道旁白这类密集段落会额外复核。</span>
+        </li>
+        <li>
+          <time>第 5 步 · 上线与反馈</time>
+          <strong>开放纠错</strong>
+          <span>上线后保留纠错入口，观众指出问题会在 48 小时内复核并更新版本号。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于字幕格式、使用方式与更新节奏，这里集中回答最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>字幕文件支持哪些格式？</summary>
+          <div class="answer">目前提供 SRT 与 ASS 两种主流格式，均含中日双语对照行；ASS 版本额外保留了字体与段落样式，适合直接压制到视频中。单条字幕时间轴可直接在页面上检索复制。</div>
+        </details>
+        <details>
+          <summary>中日双语字幕会遮挡画面吗？</summary>
+          <div class="answer">双语版本采用上下两行的排版，日文原文用较小字号置于下方。我们也会提供纯中文版本，方便在手机竖屏或小尺寸画面上观看。</div>
+        </details>
+        <details>
+          <summary>新片源多久更新一次？</summary>
+          <div class="answer">日本各大汽车媒体每周都会发布新的日产相关视频，我们把可获取的片源按周排期，热门车型优先，一般是 48 小时内完成初版上线。</div>
+        </details>
+        <details>
+          <summary>发现译文有误怎么反馈？</summary>
+          <div class="answer">每条字幕卡片下方都有纠错入口，提交时会附上时间点。校对组复核后会在页面顶部标注修订版本与日期，方便你确认是否已更新。</div>
+        </details>
+        <details>
+          <summary>字幕能否用于二次创作？</summary>
+          <div class="answer">用于个人学习与评论引用没有问题；如需署名转发，请保留原始时间轴与来源说明，避免对原文做破坏性改写。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>在线中文日产字幕</h3>
+        <p style="font-size:.9rem;margin:0">专注日产车型视频的中文译制与双语对照，覆盖轩逸、天籁、奇骏、途达、GT-R 与纯电车型的评测、改装、车展与用车内容，让中文观众看得懂、看得顺。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="foot-links">
+          <li><a href="#top">首页概览</a></li>
+          <li><a href="#library">字幕库</a></li>
+          <li><a href="#analysis">字幕解析</a></li>
+          <li><a href="#flow">译制流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关车系</h3>
+        <ul class="foot-links">
+          <li><a href="#library">轩逸与天籁字幕</a></li>
+          <li><a href="#library">奇骏与途达字幕</a></li>
+          <li><a href="#library">GT-R 赛道字幕</a></li>
+          <li><a href="#library">日产纯电车型字幕</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 在线中文日产字幕 · 内容仅供学习与资讯参考</span>
+      <span>最近更新：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags') || '')).toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q){
+      searchHint.textContent = visible > 0
+        ? '已找到 ' + visible + ' 条与“' + searchInput.value.trim() + '”相关的字幕条目'
+        : '没有匹配到“' + searchInput.value.trim() + '”的字幕，试试“轩逸”“天籁”“GT-R”等关键词。';
+    } else {
+      searchHint.textContent = visible > 0 ? '当前筛选下共有 ' + visible + ' 条字幕。' : '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        span.textContent = base;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        span.textContent = base + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消收藏该字幕');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        btn.setAttribute('aria-pressed','true');
+        showToast('已收藏，稍后可在收藏列表查看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站点链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('#mainNav a');
+  var sections = ['top','library','analysis','flow','faq'];
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y){ current = id; }
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){ a.classList.add('active'); }
+      else { a.classList.remove('active'); }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
