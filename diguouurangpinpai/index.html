@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝国uu_帝国uu官网_帝国uu品牌平台</title>
+<meta name="description" content="帝国uu是面向长期主义的品牌成长平台，提供帝国uu官网资讯、品牌方法论、会员服务与年度活动，让每一次合作都清晰可落地。">
+<meta name="keywords" content="帝国uu,帝国uu官网,帝国uu品牌平台">
+<meta property="og:title" content="帝国uu_帝国uu官网_帝国uu品牌平台">
+<meta property="og:description" content="帝国uu是面向长期主义的品牌成长平台，提供帝国uu官网资讯、品牌方法论、会员服务与年度活动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#111827;
+  --ink-soft:#374151;
+  --muted:#6b7280;
+  --line:#e3e8ef;
+  --bg:#f6f8fc;
+  --surface:#ffffff;
+  --brand:#1d4ed8;
+  --brand-dark:#16389e;
+  --brand-soft:#e8efff;
+  --accent:#0f766e;
+  --accent-soft:#e2f5f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(17,24,39,.08);
+  --shadow-sm:0 4px 14px rgba(17,24,39,.06);
+  --max:1160px;
+  --gutter:clamp(1rem,3vw,2.25rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid #93c5fd;outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(var(--max),100% - var(--gutter)*2);margin-inline:auto}
+
+/* skip link */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#4f7df7 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,78,216,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-dark)}
+.head-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;
+  padding:.6rem 1.05rem;border-radius:10px;border:0;
+  transition:transform .18s ease,background .2s ease,box-shadow .2s ease;
+}
+.head-cta:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;color:var(--ink);place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 88% -12%,rgba(29,78,216,.16),transparent 62%),
+    radial-gradient(760px 420px at 4% 108%,rgba(15,118,110,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f2f6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding-block:clamp(2.6rem,6vw,5rem)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.5px;
+  padding:.35rem .8rem;border-radius:999px;box-shadow:var(--shadow-sm);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(2rem,5.2vw,3.3rem);font-weight:800;letter-spacing:-.5px;margin:1rem 0 .9rem}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(29,78,216,.16) 62%)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.12rem);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.24)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-dark);font-weight:800;letter-spacing:-.3px}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 26px 60px rgba(17,24,39,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+}
+.hero-badge b{display:block;font-size:.95rem;color:var(--ink)}
+.hero-badge span{font-size:.78rem;color:var(--muted)}
+.hero-badge .dot{width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;flex:none}
+
+/* sections */
+section{padding-block:clamp(2.6rem,6vw,4.6rem)}
+.sec-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-tag{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:800;margin:.5rem 0 .7rem;letter-spacing:-.4px}
+.sec-head p{color:var(--ink-soft)}
+
+/* overview cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d6f8}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;font-size:1.1rem;font-weight:800}
+.c-blue{background:var(--brand-soft);color:var(--brand-dark)}
+.c-teal{background:var(--accent-soft);color:var(--accent)}
+.c-amber{background:#fff3e0;color:#b45309}
+.card h3{font-size:1.08rem;font-weight:800;margin-bottom:.45rem}
+.card p{font-size:.94rem;color:var(--ink-soft)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;position:relative}
+.split img{border-radius:20px;aspect-ratio:16/11;object-fit:cover;box-shadow:var(--shadow)}
+.tick-list li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--ink-soft)}
+.tick-list li:last-child{border-bottom:0}
+.tick-list .tk{flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.25rem}
+
+/* search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{display:flex;align-items:center;gap:.55rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem;min-width:min(320px,100%);flex:1 1 260px}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.search-box svg{flex:none;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:.2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(29,78,216,.22)}
+
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.article-meta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;font-size:.78rem;color:var(--muted)}
+.tag{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;padding:.12rem .55rem;border-radius:6px;font-size:.75rem}
+.article h3{font-size:1.06rem;font-weight:800}
+.article p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.4rem;border-top:1px solid var(--line);margin-top:.2rem}
+.actions{display:flex;gap:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:.32rem .6rem;font-size:.8rem;font-weight:700;color:var(--ink-soft);
+  transition:.2s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act[data-on="true"]{color:#b91c1c;border-color:#fecaca;background:#fff1f2}
+.act.fav[data-on="true"]{color:#a16207;border-color:#fde68a;background:#fffbeb}
+.read-more{font-size:.85rem;font-weight:800;color:var(--brand)}
+.read-more:hover{color:var(--brand-dark);text-decoration:underline}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1}
+.empty-note.show{display:block}
+
+/* highlight band */
+.band{background:linear-gradient(135deg,#12265c 0%,#1d4ed8 58%,#0f766e 100%);color:#fff}
+.band .sec-tag{color:#a7f3e6}
+.band .sec-head p{color:rgba(255,255,255,.82)}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.band-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:15px;padding:1.3rem;backdrop-filter:blur(6px);transition:.22s ease}
+.band-card:hover{background:rgba(255,255,255,.17);transform:translateY(-4px)}
+.band-card b{display:block;font-size:1.6rem;font-weight:800;letter-spacing:-.5px}
+.band-card h3{font-size:1rem;font-weight:700;margin:.35rem 0 .4rem}
+.band-card p{font-size:.9rem;color:rgba(255,255,255,.82)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.55rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.timeline b{color:var(--brand-dark);font-size:.86rem;letter-spacing:.6px}
+.timeline h3{font-size:1.02rem;font-weight:800;margin:.15rem 0 .3rem}
+.timeline p{font-size:.93rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq button{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:#fff;border:0;padding:1rem 1.15rem;text-align:left;font-weight:700;font-size:.98rem;color:var(--ink);
+}
+.faq button:hover{background:#f8faff}
+.faq .q-ico{flex:none;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s ease}
+.faq[aria-expanded="true"] .q-ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-panel p{padding:0 1.15rem 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* cta */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow-sm);
+}
+.cta-box h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;margin-bottom:.7rem}
+.cta-box p{color:var(--ink-soft)}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:1px solid var(--line);border-radius:11px;padding:.8rem .95rem;font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.cta-form input:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,78,216,.14)}
+.form-note{font-size:.82rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#0d1b3e;color:#cbd5e1;padding-block:2.6rem 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.8rem;letter-spacing:.5px}
+.site-footer a{color:#cbd5e1;font-size:.9rem;display:inline-block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:#8ab4ff}
+.site-footer p{font-size:.9rem;color:#a3b1c9}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93a2bd}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#111827;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,23,42,.55);display:grid;place-items:center;padding:1rem;z-index:400;opacity:0;pointer-events:none;transition:.25s}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3);transform:translateY(12px);transition:.25s}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{font-size:1.15rem;font-weight:800;margin-bottom:.6rem}
+.modal-card p{font-size:.93rem;color:var(--ink-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;z-index:120;font-weight:800;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-box{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem var(--gutter) 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem}
+  .head-cta{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-badge{position:static;margin-top:1rem;width:fit-content}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo small{display:none}
+  .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="帝国uu 首页">
+      <span class="logo-mark" aria-hidden="true">UU</span>
+      <span>帝国uu<small>IMPERIAL · UU</small></span>
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">平台概览</a>
+      <a href="#values">核心方法</a>
+      <a href="#insights">动态资讯</a>
+      <a href="#numbers">年度数据</a>
+      <a href="#roadmap">成长路线</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <button class="head-cta" type="button" data-open-modal="submit">提交需求</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>帝国uu · 长期价值成长平台</span>
+        <h1 id="heroTitle">帝国uu，让品牌增长有章可循，让长期主义<em>真正落地</em></h1>
+        <p class="hero-lead">帝国uu 以“策略、内容、服务、数据”四条主线，为成长型品牌提供可解释、可复用、可复盘的运营体系。我们不追逐短期噪音，而是用稳定的方法，把每一次投入沉淀为可见的品牌资产。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">浏览帝国uu最新动态</a>
+          <a class="btn btn-ghost" href="#values">了解核心方法论</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>年度合作品牌</span></div>
+          <div class="stat"><b>96.4%</b><span>续约与复购率</span></div>
+          <div class="stat"><b>9 年</b><span>持续运营经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="帝国uu团队在明亮的会议室里围绕品牌增长方案进行讨论" loading="eager">
+        <figcaption class="hero-badge">
+          <span class="dot" aria-hidden="true">★</span>
+          <span><b>2026 年度观察</b><span>帝国uu 提出“三层增长模型”</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Platform Overview</span>
+        <h2 id="aboutTitle">帝国uu是什么：一个面向品牌长期合作的平台</h2>
+        <p>帝国uu 把分散的品牌服务整合为统一的协作入口。从前期诊断到内容生产，再到渠道分发与效果复盘，团队可以在同一套标准下推进工作，减少沟通损耗，也让每一份投入都能被追踪和解释。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico c-blue" aria-hidden="true">诊</div>
+          <h3>品牌诊断</h3>
+          <p>围绕定位清晰度、内容一致性、渠道效率与用户资产四个维度，帝国uu 输出一份可执行的现状评估，帮助团队明确优先级，而不是同时铺开所有动作。</p>
+        </article>
+        <article class="card">
+          <div class="ico c-teal" aria-hidden="true">策</div>
+          <h3>策略中台</h3>
+          <p>把品牌主张转化为可落地的表达规则与内容模板，帝国uu 让不同团队在同一口径下创作，避免对外信息割裂，也让新成员更快进入状态。</p>
+        </article>
+        <article class="card">
+          <div class="ico c-amber" aria-hidden="true">数</div>
+          <h3>数据复盘</h3>
+          <p>帝国uu 用统一看板记录关键节点，将曝光、互动、转化与复购串成完整链路，让每一次复盘都有依据，下一轮决策更有把握。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" aria-labelledby="valuesTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="sec-tag">Core Method</span>
+          <h2 id="valuesTitle">帝国uu 的核心方法：把长期主义拆成可执行的动作</h2>
+          <p>长期主义不是口号，而是一系列稳定重复的动作。帝国uu 将品牌成长拆解为认知、信任、偏好、推荐四个阶段，每个阶段都配有明确的衡量指标与执行清单。</p>
+        </div>
+        <ul class="tick-list">
+          <li><span class="tk" aria-hidden="true">✓</span><span><strong>认知阶段：</strong>帝国uu 强调“被看见的方式比被看见的次数更重要”，通过稳定选题与视觉规范建立辨识度。</span></li>
+          <li><span class="tk" aria-hidden="true">✓</span><span><strong>信任阶段：</strong>以真实案例、透明流程与可验证数据，逐步降低用户的决策成本。</span></li>
+          <li><span class="tk" aria-hidden="true">✓</span><span><strong>偏好阶段：</strong>帝国uu 通过会员服务与年度活动，把一次性互动转化为持续关系。</span></li>
+          <li><span class="tk" aria-hidden="true">✓</span><span><strong>推荐阶段：</strong>设计清晰的口碑触发点，让满意用户愿意主动分享，形成自然增长。</span></li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="帝国uu品牌团队在白板上梳理四阶段增长模型的流程节点" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="insights" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News &amp; Insights</span>
+        <h2 id="insightsTitle">帝国uu 动态资讯：观点、案例与方法更新</h2>
+        <p>这里汇集帝国uu 近期的研究笔记、品牌观察与活动记录。你可以使用搜索与标签筛选快速定位感兴趣的内容，也可以收藏文章稍后细读。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索帝国uu资讯，如“会员服务”“年度活动”" aria-label="搜索帝国uu资讯">
+        </label>
+        <div class="chips" role="group" aria-label="按标签筛选资讯">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="方法" aria-pressed="false">方法</button>
+          <button class="chip" type="button" data-filter="案例" aria-pressed="false">案例</button>
+          <button class="chip" type="button" data-filter="活动" aria-pressed="false">活动</button>
+          <button class="chip" type="button" data-filter="会员" aria-pressed="false">会员</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="article" data-tag="方法" data-text="帝国uu 三层增长模型 品牌策略 内容一致性">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu团队成员围坐讨论三层增长模型的策略白板" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">方法</span><span>2026-11-18</span></div>
+            <h3>帝国uu 三层增长模型：从定位到复购的完整路径</h3>
+            <p>我们把品牌增长拆为“认知—信任—复购”三层，每层对应不同的内容密度与衡量方式，帮助团队判断当下应该加码还是收敛动作。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">36</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="案例" data-text="帝国uu 案例 区域品牌 复购 会员服务">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu为区域品牌设计会员服务流程的现场记录照片" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">案例</span><span>2026-10-27</span></div>
+            <h3>一个区域品牌的九个月：复购率如何提升到 41%</h3>
+            <p>帝国uu 与一家区域生活方式品牌合作，通过会员权益重排与服务触点前置，让老客回流成为可预测的日常动作。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">52</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="活动" data-text="帝国uu 年度活动 品牌人 现场 2026">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu年度活动现场，嘉宾在台上分享品牌成长经验" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">活动</span><span>2026-09-14</span></div>
+            <h3>帝国uu 年度活动回顾：把经验变成可复用的方法</h3>
+            <p>两天时间里，来自零售、内容与服务行业的伙伴分享了各自的实践。帝国uu 将现场讨论整理为一份可下载的话题清单。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">28</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="会员" data-text="帝国uu 会员服务 权益 诊断 年度">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu会员服务团队为客户讲解年度权益与诊断报告" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">会员</span><span>2026-08-06</span></div>
+            <h3>帝国uu 会员服务升级：诊断频次与响应速度同步提升</h3>
+            <p>新增季度诊断与专属对接人，会员可优先获取选题库与活动名额，帝国uu 希望把支持做得更靠近实际工作节奏。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">44</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="方法" data-text="帝国uu 内容一致性 表达规则 品牌手册">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu内容团队在工作台上校对品牌表达规则手册" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">方法</span><span>2026-07-21</span></div>
+            <h3>内容一致性检查表：帝国uu 的四道自检</h3>
+            <p>从选题、表述、视觉到收尾，我们整理了一份每次发布前都能用上的检查表，帮助减少返工，也让表达更加稳定。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">19</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="案例" data-text="帝国uu 服务品牌 口碑 推荐 复购">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="帝国uu服务品牌的空间现场，展示开放而整洁的工作环境" loading="lazy">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">案例</span><span>2026-06-09</span></div>
+            <h3>把口碑做成机制：一个服务品牌的推荐增长实验</h3>
+            <p>帝国uu 协助团队梳理关键时刻，设计轻量化的分享动线，让满意用户从“愿意说”过渡到“顺手说”。</p>
+            <div class="article-foot">
+              <a class="read-more" href="#insights">阅读全文 →</a>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">33</span></button>
+                <button class="act fav" type="button" aria-pressed="false"><span aria-hidden="true">★</span><span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试更换关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="numbers" aria-labelledby="numbersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Yearly Data</span>
+        <h2 id="numbersTitle" style="color:#fff">帝国uu 年度观察：用数据说明稳定的价值</h2>
+        <p>以下数据来自帝国uu 2026 年度内部统计与合作伙伴反馈，用于说明方法落地后的真实变化，也为下一阶段的合作提供参考。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-card"><b>128</b><h3>活跃合作品牌</h3><p>覆盖零售、内容、服务与生活方式领域，其中 62% 的合作周期超过两年。</p></div>
+        <div class="band-card"><b>96.4%</b><h3>续约与复购率</h3><p>帝国uu 将服务过程透明化，让续约决定建立在清晰的数据之上。</p></div>
+        <div class="band-card"><b>2.7 倍</b><h3>内容复用效率</h3><p>统一表达规则后，同一素材在多渠道的复用率显著提升，制作返工减少。</p></div>
+        <div class="band-card"><b>41%</b><h3>典型案例复购提升</h3><p>会员权益重排与服务触点前置，让老客回流成为可预测的日常动作。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap" aria-labelledby="roadmapTitle">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="帝国uu团队与合作伙伴握手，开启年度品牌成长路线图" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="sec-tag">Roadmap</span>
+          <h2 id="roadmapTitle">帝国uu 成长路线：四个阶段，稳步推进</h2>
+          <p>每个合作周期，帝国uu 都会与团队共同确认阶段目标，避免目标过多导致注意力分散。以下为典型路径，具体节奏会依据实际情况调整。</p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <b>PHASE 01 · 诊断</b>
+            <h3>看清现状与差距</h3>
+            <p>通过访谈与数据盘点，确认品牌在定位、内容与渠道上的真实状态，形成一份聚焦的改进清单。</p>
+          </li>
+          <li>
+            <b>PHASE 02 · 立规</b>
+            <h3>建立表达与协作规则</h3>
+            <p>帝国uu 输出表达准则与协作流程，让团队在日常工作中有一致的判断依据，减少反复沟通。</p>
+          </li>
+          <li>
+            <b>PHASE 03 · 落地</b>
+            <h3>内容与活动同步推进</h3>
+            <p>围绕关键节点推进内容生产与年度活动，确保动作之间有衔接，而不是彼此孤立。</p>
+          </li>
+          <li>
+            <b>PHASE 04 · 复盘</b>
+            <h3>复盘与沉淀</h3>
+            <p>用统一看板回顾阶段成果，把有效做法转为可复用模板，为下一周期提供起点。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于帝国uu，你可能想了解的问题</h2>
+        <p>我们整理了合作前最常被问到的几类问题，帮助你判断帝国uu 是否适合现阶段的团队需求。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq" aria-expanded="false">
+          <button type="button"><span>帝国uu 适合什么阶段的品牌？</span><span class="q-ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>帝国uu 主要面向已经拥有稳定产品或服务、希望提升品牌辨识度与复购能力的团队。无论是区域品牌还是成长期品牌，只要愿意投入时间建立长期规则，都能从中获得清晰的判断依据。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button"><span>合作通常从哪里开始？</span><span class="q-ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>一般从一次品牌诊断开始。帝国uu 会先了解你的现状与目标，再给出阶段性建议。如果双方对方向与节奏达成一致，再进入正式合作。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button"><span>帝国uu 的会员服务包含什么？</span><span class="q-ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>会员服务包括季度诊断、专属对接人、优先级选题支持以及年度活动的优先名额。具体权益会随合作周期与规模有所调整，我们会在沟通时逐项说明。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button"><span>如何获取帝国uu 的动态与方法资料？</span><span class="q-ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>你可以浏览本页“动态资讯”栏目，使用搜索与标签筛选查找需要的主题；也可以填写下方表单，订阅帝国uu 的月度观察邮件。</p></div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button"><span>帝国uu 会公开合作案例细节吗？</span><span class="q-ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>在获得合作方授权的前提下，帝国uu 会分享部分案例的关键过程与结果数据。涉及商业机密的内容会做必要处理，确保信息可信且不越界。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="sec-tag">Get Started</span>
+          <h2 id="contactTitle" style="margin-top:.5rem">与帝国uu 一起，把增长做成一件长期的事</h2>
+          <p>留下你的需求与联系方式，帝国uu 团队会在两个工作日内回复。你也可以先浏览页面内容，再决定是否需要一次初步沟通。</p>
+          <p class="form-note" style="margin-top:.9rem">我们尊重你的时间，也尊重你的信息。提交后仅用于需求沟通，不会用于其他用途。</p>
+        </div>
+        <form class="cta-form" id="contactForm" novalidate>
+          <label for="cname" style="font-size:.85rem;font-weight:700;color:var(--ink-soft)">你的称呼</label>
+          <input id="cname" name="name" type="text" placeholder="请输入称呼" required>
+          <label for="clink" style="font-size:.85rem;font-weight:700;color:var(--ink-soft)">联系方式</label>
+          <input id="clink" name="contact" type="text" placeholder="邮箱或电话" required>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-note" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>帝国uu</h3>
+        <p>帝国uu 是一个面向长期主义的品牌成长平台，通过策略、内容、服务与数据的协同，帮助团队把品牌投入沉淀为可持续的资产。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <a href="#about">平台概览</a><br>
+        <a href="#values">核心方法</a><br>
+        <a href="#insights">动态资讯</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <a href="#numbers">年度数据</a><br>
+        <a href="#roadmap">成长路线</a><br>
+        <a href="#contact">会员咨询</a><br>
+        <a href="#insights">案例库</a>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <a href="mailto:hello@imperialuu.example">hello@imperialuu.example</a><br>
+        <a href="tel:+864001234567">400-123-4567</a><br>
+        <span style="font-size:.9rem;color:#a3b1c9">工作日 9:00–18:00</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝国uu · 保留所有权利</span>
+      <span>帝国uu 官网 · 品牌平台 · 持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提交需求入口</h3>
+    <p id="modalBody">请填写合作方向与联系方式，帝国uu 团队将在两个工作日内与你联系。你也可以直接在页面底部表单中提交。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary" type="button" id="modalGo">去填写</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"帝国uu",
+  "alternateName":"帝国uu官网",
+  "url":"https://www.imperialuu.example/",
+  "description":"帝国uu是面向长期主义的品牌成长平台，提供品牌诊断、策略中台、内容一致性与数据复盘服务。",
+  "slogan":"让品牌增长有章可循",
+  "foundingDate":"2017",
+  "sameAs":["https://www.imperialuu.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"帝国uu",
+  "url":"https://www.imperialuu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.imperialuu.example/#insights?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,ctx){return (ctx||document).querySelector(s);};
+  var $$ = function(s,ctx){return Array.prototype.slice.call((ctx||document).querySelectorAll(s));};
+  var toastEl = $("#toast");
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toastEl.classList.remove("show");},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = $("#navToggle"), nav = $("#primaryNav");
+  navToggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$("#primaryNav a").forEach(function(a){
+    a.addEventListener("click", function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = $("#searchInput"), grid = $("#newsGrid"), emptyNote = $("#emptyNote");
+  var cards = $$(".article", grid);
+  var chips = $$(".chip");
+  var activeTag = "all";
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute("data-tag") || "";
+      var text = ((card.getAttribute("data-text")||"") + " " + card.textContent).toLowerCase();
+      var matchTag = (activeTag === "all") || (tag === activeTag);
+      var matchText = !q || text.indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle("show", shown === 0);
+  }
+  searchInput.addEventListener("input", applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      activeTag = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  $$(".act.like").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var numEl = $(".like-num", btn);
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.getAttribute("aria-pressed") === "true";
+      if(on){ n = Math.max(0, n - 1); btn.setAttribute("aria-pressed","false"); }
+      else { n = n + 1; btn.setAttribute("aria-pressed","true"); toast("已为这篇文章点赞，感谢你的认可"); }
+      numEl.textContent = n;
+    });
+  });
+  $$(".act.fav").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      var label = $("span:last-child", btn);
+      if(label) label.textContent = on ? "收藏" : "已收藏";
+      toast(on ? "已取消收藏" : "已收藏，稍后可继续查看");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  $$("#faqList .faq").forEach(function(item){
+    var btn = $("button", item), panel = $(".faq-panel", item);
+    btn.addEventListener("click", function(){
+      var open = item.getAttribute("aria-expanded") === "true";
+      item.setAttribute("aria-expanded", open ? "false" : "true");
+      panel.style.maxHeight = open ? "0px" : (panel.scrollHeight + "px");
+    });
+  });
+
+  /* 提交需求弹窗 */
+  var modal = $("#modal");
+  function openModal(){
+    modal.classList.add("show");
+    $("#modalClose").focus();
+  }
+  function closeModal(){
+    modal.classList.remove("show");
+  }
+  $$("[data-open-modal]").forEach(function(b){
+    b.addEventListener("click", openModal);
+  });
+  $("#modalClose").addEventListener("click", closeModal);
+  $("#modalGo").addEventListener("click", function(){
+    closeModal();
+    var target = $("#contact");
+    target.scrollIntoView({behavior:"smooth", block:"start"});
+    setTimeout(function(){ $("#cname").focus(); }, 500);
+  });
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modal.classList.contains("show")) closeModal();
+  });
+
+  /* 底部表单 */
+  var form = $("#contactForm"), formMsg = $("#formMsg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#cname").value.trim(), contact = $("#clink").value.trim();
+    if(!name || !contact){
+      formMsg.textContent = "请填写称呼与联系方式，方便帝国uu 团队与你联系。";
+      formMsg.style.color = "#b91c1c";
+      return;
+    }
+    formMsg.textContent = "提交成功，帝国uu 团队会在两个工作日内与你联系。";
+    formMsg.style.color = "#0f766e";
+    toast("已收到你的需求，感谢关注帝国uu");
+    form.reset();
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = $("#toTop");
+  var sections = $$("main section[id]");
+  var navLinks = $$("#primaryNav a");
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    toTop.classList.toggle("show", y > 480);
+    var current = "";
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 120 <= y) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute("href") || "";
+      a.setAttribute("aria-current", href === "#" + current ? "true" : "false");
+    });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
